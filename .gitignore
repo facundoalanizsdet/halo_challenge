@@ -1,0 +1,19 @@
+# Dependencias
+node_modules/
+dist/
+
+# Test artifacts
+error_reports/reports/*
+!error_reports/reports/.gitkeep
+
+# Logs
+logs
+*.log
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Archivos de SO
+.DS_Store
+Thumbs.db
